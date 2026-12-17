@@ -30,7 +30,7 @@ Requires `dbscan` and `deldir`.
 ## Python
 
 ```bash
-pip install "git+https://github.com/george-hall-ucl/friendlycells#subdirectory=python"
+pip install friendlycells
 ```
 
 Requires `pandas`, `numpy` and `scipy`.
