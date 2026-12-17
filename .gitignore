@@ -5,3 +5,6 @@ docs/
 python/friendlycells.egg-info
 site/_site/
 site/.quarto/
+R/*.Rcheck/
+R/*.tar.gz
+python/dist/
