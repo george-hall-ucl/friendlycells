@@ -22,7 +22,7 @@ It is available for R and Python and is compatible with Visium, Visium HD
 ## R
 
 ```r
-remotes::install_github("george-hall-ucl/friendlycells", subdir = "R")
+install.packages("friendlycells")
 ```
 
 Requires `dbscan` and `deldir`.
